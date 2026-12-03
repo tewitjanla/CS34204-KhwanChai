@@ -1,0 +1,17 @@
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/bin/Debug/net11.0/ElectricityAssignment
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/bin/Debug/net11.0/ElectricityAssignment.deps.json
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/bin/Debug/net11.0/ElectricityAssignment.runtimeconfig.json
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/bin/Debug/net11.0/ElectricityAssignment.runtimeconfig.dev.json
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/bin/Debug/net11.0/ElectricityAssignment.dll
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/bin/Debug/net11.0/ElectricityAssignment.pdb
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/obj/Debug/net11.0/ElectricityAssignment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/obj/Debug/net11.0/ElectricityAssignment.AssemblyInfoInputs.cache
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/obj/Debug/net11.0/ElectricityAssignment.AssemblyInfo.cs
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/obj/Debug/net11.0/ElectricityAssignment.csproj.CoreCompileInputs.cache
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/obj/Debug/net11.0/ElectricityAssignment.sourcelink.json
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/obj/Debug/net11.0/ElectricityAssignment.dll
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/obj/Debug/net11.0/refint/ElectricityAssignment.dll
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/obj/Debug/net11.0/ElectricityAssignment.pdb
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/obj/Debug/net11.0/ElectricityAssignment.genruntimeconfig.cache
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/obj/Debug/net11.0/ref/ElectricityAssignment.dll
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/obj/Debug/net11.0/Electric.FF5DCB82.Up2Date

@@ -1,0 +1,17 @@
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ShippingAssignment/bin/Debug/net11.0/ShippingAssignment
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ShippingAssignment/bin/Debug/net11.0/ShippingAssignment.deps.json
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ShippingAssignment/bin/Debug/net11.0/ShippingAssignment.runtimeconfig.json
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ShippingAssignment/bin/Debug/net11.0/ShippingAssignment.runtimeconfig.dev.json
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ShippingAssignment/bin/Debug/net11.0/ShippingAssignment.dll
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ShippingAssignment/bin/Debug/net11.0/ShippingAssignment.pdb
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ShippingAssignment/obj/Debug/net11.0/ShippingAssignment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ShippingAssignment/obj/Debug/net11.0/ShippingAssignment.AssemblyInfoInputs.cache
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ShippingAssignment/obj/Debug/net11.0/ShippingAssignment.AssemblyInfo.cs
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ShippingAssignment/obj/Debug/net11.0/ShippingAssignment.csproj.CoreCompileInputs.cache
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ShippingAssignment/obj/Debug/net11.0/ShippingAssignment.sourcelink.json
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ShippingAssignment/obj/Debug/net11.0/ShippingAssignment.dll
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ShippingAssignment/obj/Debug/net11.0/refint/ShippingAssignment.dll
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ShippingAssignment/obj/Debug/net11.0/ShippingAssignment.pdb
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ShippingAssignment/obj/Debug/net11.0/ShippingAssignment.genruntimeconfig.cache
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ShippingAssignment/obj/Debug/net11.0/ref/ShippingAssignment.dll
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/ShippingAssignment/obj/Debug/net11.0/Shipping.2504D987.Up2Date
