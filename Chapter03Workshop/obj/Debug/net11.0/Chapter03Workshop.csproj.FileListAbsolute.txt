@@ -1,0 +1,17 @@
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Chapter03Workshop/obj/Debug/net11.0/Chapter03Workshop.GeneratedMSBuildEditorConfig.editorconfig
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Chapter03Workshop/obj/Debug/net11.0/Chapter03Workshop.AssemblyInfoInputs.cache
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Chapter03Workshop/obj/Debug/net11.0/Chapter03Workshop.AssemblyInfo.cs
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Chapter03Workshop/obj/Debug/net11.0/Chapter03Workshop.csproj.CoreCompileInputs.cache
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Chapter03Workshop/obj/Debug/net11.0/Chapter03Workshop.sourcelink.json
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Chapter03Workshop/bin/Debug/net11.0/Chapter03Workshop
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Chapter03Workshop/bin/Debug/net11.0/Chapter03Workshop.deps.json
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Chapter03Workshop/bin/Debug/net11.0/Chapter03Workshop.runtimeconfig.json
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Chapter03Workshop/bin/Debug/net11.0/Chapter03Workshop.runtimeconfig.dev.json
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Chapter03Workshop/bin/Debug/net11.0/Chapter03Workshop.dll
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Chapter03Workshop/bin/Debug/net11.0/Chapter03Workshop.pdb
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Chapter03Workshop/obj/Debug/net11.0/Chapter03Workshop.dll
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Chapter03Workshop/obj/Debug/net11.0/refint/Chapter03Workshop.dll
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Chapter03Workshop/obj/Debug/net11.0/Chapter03Workshop.pdb
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Chapter03Workshop/obj/Debug/net11.0/Chapter03Workshop.genruntimeconfig.cache
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Chapter03Workshop/obj/Debug/net11.0/ref/Chapter03Workshop.dll
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Chapter03Workshop/obj/Debug/net11.0/Chapter0.55D560DD.Up2Date
