@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/ElectricityAssignment.csproj",
-      "projectName": "ElectricityAssignment",
-      "projectPath": "/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/ElectricityAssignment.csproj",
+      "projectUniqueName": "/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment02/ShippingAssignment/ShippingAssignment.csproj",
+      "projectName": "ShippingAssignment",
+      "projectPath": "/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment02/ShippingAssignment/ShippingAssignment.csproj",
       "packagesPath": "/Users/thxerpjl/.nuget/packages/",
-      "outputPath": "/Users/thxerpjl/Desktop/CS34204-KhwanChai/ElectricityAssignment/obj/",
+      "outputPath": "/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment02/ShippingAssignment/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/thxerpjl/.nuget/NuGet/NuGet.Config"
