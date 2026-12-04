@@ -1,0 +1,17 @@
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment03/ParkingAssignment/bin/Debug/net11.0/ParkingAssignment
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment03/ParkingAssignment/bin/Debug/net11.0/ParkingAssignment.deps.json
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment03/ParkingAssignment/bin/Debug/net11.0/ParkingAssignment.runtimeconfig.json
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment03/ParkingAssignment/bin/Debug/net11.0/ParkingAssignment.runtimeconfig.dev.json
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment03/ParkingAssignment/bin/Debug/net11.0/ParkingAssignment.dll
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment03/ParkingAssignment/bin/Debug/net11.0/ParkingAssignment.pdb
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment03/ParkingAssignment/obj/Debug/net11.0/ParkingAssignment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment03/ParkingAssignment/obj/Debug/net11.0/ParkingAssignment.AssemblyInfoInputs.cache
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment03/ParkingAssignment/obj/Debug/net11.0/ParkingAssignment.AssemblyInfo.cs
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment03/ParkingAssignment/obj/Debug/net11.0/ParkingAssignment.csproj.CoreCompileInputs.cache
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment03/ParkingAssignment/obj/Debug/net11.0/ParkingAssignment.sourcelink.json
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment03/ParkingAssignment/obj/Debug/net11.0/ParkingAssignment.dll
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment03/ParkingAssignment/obj/Debug/net11.0/refint/ParkingAssignment.dll
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment03/ParkingAssignment/obj/Debug/net11.0/ParkingAssignment.pdb
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment03/ParkingAssignment/obj/Debug/net11.0/ParkingAssignment.genruntimeconfig.cache
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment03/ParkingAssignment/obj/Debug/net11.0/ref/ParkingAssignment.dll
+/Users/thxerpjl/Desktop/CS34204-KhwanChai/Assignment03/ParkingAssignment/obj/Debug/net11.0/ParkingA.12794C6E.Up2Date
